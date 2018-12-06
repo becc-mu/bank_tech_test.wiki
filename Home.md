@@ -18,7 +18,7 @@ Ruby is used to write this App and Rspec for testing, and RuboCop for linting.
 ![](https://github.com/becc-mu/bank_tech_test/blob/master/assets/Screen_shot.png)
 
 ### Not happy and Errors
-* Cannot print statement If create account `require './lib/account'` Error `Uninitialized constant Account::Stateement`
+* Cannot print statement `print account.print_statement` If created account `require './lib/account'` Error `Uninitialized constant Account::Stateement`
 * Cannot withdraw amount more than the balance error `Insufficient funds`
 * Amount input must be numbers error `You must enter a number`
 
